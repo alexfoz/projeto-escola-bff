@@ -1,0 +1,20 @@
+feat: adiciona cadastro de processos
+
+fix: corrige cálculo do ITCMD
+
+docs: atualiza documentação
+
+refactor: reorganiza controllers
+
+test: adiciona testes unitários
+
+chore: atualiza dependências
+
+--------------------------------------------------------------------------------
+
+feat: estrutura inicial do projeto e aulas 1 a 4
+feat: adiciona exercícios sobre condicionais
+feat: implementa primeiros exemplos com funções
+feat: inicia servidor Express
+feat: cria primeira rota GET
+feat: implementa BFF de produtos

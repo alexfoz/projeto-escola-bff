@@ -1,0 +1,28 @@
+Aula 02 – Objetos em JavaScript: Estruturas de Dados e Objetos Aninhados
+Objetivos da aula
+
+Ao final desta aula você será capaz de:
+
+Compreender o conceito de objetos em JavaScript.
+Criar objetos utilizando chaves {}.
+Organizar informações relacionadas dentro de um único objeto.
+Acessar propriedades utilizando a notação por ponto (.).
+Criar objetos aninhados (Nested Objects).
+Navegar entre propriedades de objetos.
+Relacionar objetos JavaScript com RECORD do PL/SQL.
+Entender como objetos se transformam em JSON para APIs REST.
+Conceitos aprendidos
+Objetos (Object)
+Propriedades
+Objetos aninhados
+Notação por ponto (objeto.propriedade)
+Estrutura hierárquica
+Organização de dados
+Introdução ao JSON
+Paralelo entre JavaScript e PL/SQL
+Exercícios realizados
+Criação do objeto processo.
+Criação do objeto requerente.
+Acesso às propriedades nome e cpf.
+Uso de objetos aninhados.
+Impressão de dados utilizando console.log().

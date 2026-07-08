@@ -1,0 +1,93 @@
+Aula 03 – Arrays em JavaScript: Coleções de Dados e Iteração
+
+Na minha opinião, esta será a primeira aula que realmente começa a se parecer com o desenvolvimento de sistemas.
+
+Até agora trabalhamos com um único processo.
+
+Na prática, um sistema trabalha com vários processos.
+
+Por exemplo:
+
+Processo 10
+Processo 11
+Processo 12
+Processo 13
+
+Em JavaScript, usamos um Array para representar essa coleção.
+
+O que aprenderemos
+Conceitos
+O que é um Array
+Criar Arrays
+Acessar posições
+Índices (0, 1, 2...)
+Arrays de objetos
+Métodos básicos (push, pop, length)
+Percorrer Arrays
+Comparação com PL/SQL
+
+Faremos um paralelo com:
+
+Collections
+Nested Tables
+VARRAY
+Loops
+
+Você vai perceber que muitos conceitos já são familiares.
+
+Projeto da Aula
+
+Vamos evoluir nosso SGP.
+
+Hoje temos:
+
+const processo = {
+   ...
+}
+
+Depois da Aula 03 teremos:
+
+const processos = [
+    {
+        numeroProcesso: 10,
+        requerente: {
+            nome: "João da Silva"
+        }
+    },
+    {
+        numeroProcesso: 11,
+        requerente: {
+            nome: "Maria Oliveira"
+        }
+    },
+    {
+        numeroProcesso: 12,
+        requerente: {
+            nome: "Carlos Souza"
+        }
+    }
+];
+
+Perceba a evolução:
+
+Objeto
+        ↓
+Array de Objetos
+
+É exatamente assim que uma API REST normalmente devolve uma lista de registros.
+
+Objetivo da Aula
+
+Ao final da aula você saberá responder perguntas como:
+
+Como mostrar todos os processos?
+
+Como acessar o segundo processo?
+
+Como saber quantos processos existem?
+
+Como adicionar um novo processo?
+
+Como remover um processo?
+
+Essas operações aparecem em praticamente qualquer sistema.

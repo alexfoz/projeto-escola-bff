@@ -1,0 +1,31 @@
+Aula 01 – Fundamentos da Linguagem JavaScript: Variáveis, Tipos de Dados e Template Strings
+Objetivos da aula
+
+Ao final desta aula você será capaz de:
+
+Entender o papel do JavaScript no ecossistema Node.js.
+Declarar variáveis utilizando const e let.
+Identificar os principais tipos de dados:
+String
+Number
+Boolean
+Utilizar o método console.log().
+Escrever mensagens utilizando Template Strings (${}).
+Aplicar a convenção camelCase para nomear variáveis.
+Executar um programa JavaScript utilizando o Node.js.
+Conceitos aprendidos
+const
+let
+Strings
+Numbers
+Boolean
+console.log()
+Template Strings
+toFixed()
+camelCase
+Execução de arquivos .js pelo Node.js
+Exercícios realizados
+Cadastro simples de um processo.
+Impressão de dados no console.
+Formatação de valores monetários.
+Primeira execução de um programa JavaScript.

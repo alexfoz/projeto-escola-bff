@@ -1,0 +1,30 @@
+Próximo passo: Aula 04
+
+Título: Funções em JavaScript: Reutilização de Código e Escopo
+
+Essa aula é um divisor de águas. Até agora, nosso código faz tudo "em linha". A partir da Aula 04, vamos aprender a organizar o código em blocos reutilizáveis.
+
+Vamos ver:
+
+O que é uma função.
+Como criar uma função.
+Como passar parâmetros.
+Como retornar valores (return).
+Diferença entre função e método.
+Escopo de variáveis.
+Como uma função ajuda a evitar repetição de código.
+
+E faremos tudo usando o contexto do ITCMD.
+
+Por exemplo, em vez de escrever várias vezes:
+
+console.log(`Nome: ${processos[0].requerente.nome}`);
+
+vamos criar uma função como:
+
+function exibirProcesso(processo) {
+    console.log(`Processo: ${processo.numeroProcesso}`);
+    console.log(`Requerente: ${processo.requerente.nome}`);
+}
+
+Assim, poderemos reutilizar a mesma lógica para qualquer processo.

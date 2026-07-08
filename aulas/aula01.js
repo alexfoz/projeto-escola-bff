@@ -1,0 +1,12 @@
+const numeroProcesso = '10';
+const requerente = 'João da Silva';
+const tipoProcesso = 'Doação de bens';
+const situação = 'Em andamento';
+const dataAbertura = '2023-01-15';
+const valorEstimado = 5000.00; 
+console.log(`O número do processo é: ${numeroProcesso}`);
+console.log(`O requerente é: ${requerente}`);
+console.log(`O tipo de processo é: ${tipoProcesso}`);
+console.log(`A situação do processo é: ${situação}`);
+console.log(`A data de abertura é: ${dataAbertura}`);
+console.log(`O valor estimado é: R$ ${valorEstimado.toFixed(2)}`);

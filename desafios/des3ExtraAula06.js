@@ -30,6 +30,7 @@ const processos = [
 for  (let i = 0; i < processos.length; i++) {
     console.log(processos[i].numero),
     console.log(processos[i].valor),
-    console.log(processos[i].requerente);
+    console.log(processos[i].requerente)
+    console.log("-*-*-*-*-*-*-*-*-*"); /*gostei da descoberta, aprendi mais uma*/
 }
 

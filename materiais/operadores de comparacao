@@ -1,0 +1,13 @@
+Operadores de comparação
+
+Você vai utilizar muito estes:
+
+Operador	Significado	Exemplo
+>	maior que	valor > 1000
+<	menor que	idade < 18
+>=	maior ou igual	nota >= 7
+<=	menor ou igual	idade <= 60
+==	igual (comparação simples)	valor == 10
+===	igual (valor e tipo)	valor === 10
+!=	diferente	valor != 0
+!==	diferente (valor e tipo)	valor !== "10"

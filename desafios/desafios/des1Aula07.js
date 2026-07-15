@@ -21,18 +21,48 @@ const processos = [
     }
 ];
 
+    /*let encontrou = false;
+
         for (let i = 0; i < processos.length; i++) {
 
             const processo = processos[i];
 
-            if (processo.numero == 102) {
+            if (processo.numero === 102) {
 
+                encontro = true;
+
+                console.log("Processo encontrado");
                 console.log(processo.numero);
                 console.log(processo.requerente);
                 console.log(processo.valor);
 
-            } else {
-                console.log("Registro não encontrado");
             }
             
         }
+
+        if (encontrou === false) {
+            console.log("Registro não encontrado");
+        }*/
+
+            // Ainda não encontramos o processo
+let encontrou = false;
+
+for (let i = 0; i < processos.length; i++) {
+
+    const processo = processos[i];
+
+    if (processo.numero === 102) {
+
+        encontrou = true;
+
+        console.log("Processo encontrado!");
+        console.log("Número:", processo.numero);
+        console.log("Requerente:", processo.requerente);
+        console.log("Valor:", processo.valor);
+    }
+}
+
+// Depois que terminou de percorrer o array
+if (encontrou === false) {
+    console.log("Registro não encontrado.");
+}

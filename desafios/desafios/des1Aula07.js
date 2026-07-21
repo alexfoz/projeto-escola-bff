@@ -10,12 +10,12 @@ const processos = [
         valor: 180000
     },
     {
-        numero: 102,
+        numero: 109,
         requerente: "Maria",
         valor: 75000
     },
     {
-        numero: 103,
+        numero: 102,
         requerente: "Pedro",
         valor: 210000
     }
